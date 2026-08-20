@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Nexora | Business Operations Decision & Process Intelligence Lab</title>
+<meta name="description" content="Case executivo de Business Operations para aquisição, ativação, retenção, churn e expansão em SaaS B2B." />
+<link rel="stylesheet" href="assets/styles.css" />
+<!-- GitHub Pages shell: UI, data and logic live in /assets; analytics implementation lives in /src and /sql. -->
+</head>
+<body>
+<div class="tooltip" id="tooltip"></div>
+<header class="top">
+  <div class="brand"><img src="assets/nexora-logo.png" alt="Nexora"><div class="case-title">Decision & Process Intelligence Lab · Business Operations Senior</div></div>
+  <div class="top-actions"><button class="btn" id="printBtn">Imprimir / PDF</button><button class="btn primary" id="themeBtn">Modo escuro</button></div>
+</header>
+<div class="layout">
+<aside class="side">
+  <div class="label">Navegação</div>
+  <nav class="nav">
+    <a href="#executive" class="active"><span class="dot"></span>Resumo executivo</a>
+    <a href="#warroom"><span class="dot"></span>War Room</a>
+    <a href="#hypotheses"><span class="dot"></span>Hipóteses</a>
+    <a href="#growth"><span class="dot"></span>Growth system</a>
+    <a href="#acquisition"><span class="dot"></span>Aquisição</a>
+    <a href="#pipeline"><span class="dot"></span>Pipeline & Forecast</a>
+    <a href="#activation"><span class="dot"></span>Ativação</a>
+    <a href="#retention"><span class="dot"></span>Retenção</a>
+    <a href="#churn"><span class="dot"></span>Churn / causa raiz</a>
+    <a href="#operations"><span class="dot"></span>Produtividade Ops</a>
+    <a href="#processes"><span class="dot"></span>Process Intelligence</a>
+    <a href="#processportfolio"><span class="dot"></span>Process Mining</a>
+    <a href="#crmops"><span class="dot"></span>CRM & Customer 360</a>
+    <a href="#voc"><span class="dot"></span>Voice of Customer</a>
+    <a href="#experiment"><span class="dot"></span>Experimentação</a>
+    <a href="#decisions"><span class="dot"></span>Decisões</a>
+    <a href="#governance"><span class="dot"></span>Governança</a>
+    <a href="#method"><span class="dot"></span>Método & dados</a>
+  </nav>
+  <div class="side-note"><b>Princípio do case</b><br>O dashboard é evidência. O produto final é uma recomendação priorizada que muda uma decisão operacional.</div>
+</aside>
+<div class="content">
+<section class="hero">
+  <div class="hero-grid"><div>
+    <div class="eyebrow">Case aderente à vaga · Analista de Business Operations Sênior</div>
+    <h1>Onde o crescimento está vazando?</h1>
+    <p>A Nexora é uma empresa fictícia de SaaS B2B para operações comerciais. Este laboratório conecta aquisição, pipeline, ativação, retenção, produtividade e processos ponta a ponta para descobrir onde crescimento, margem e capacidade estão vazando — e qual decisão muda o resultado.</p>
+    <div class="hero-question">Pergunta executiva: se só três iniciativas pudessem entrar no plano dos próximos 90 dias, quais maximizariam crescimento sustentável e eficiência?</div>
+  </div><div class="hero-badge"><small>Conclusão do diagnóstico sintético</small><b>3 alavancas</b><small>explicam a maior parte da oportunidade: ativação D0–D7, ERP e churn comportamental.</small></div></div>
+</section>
+<div class="filters">
+  <div class="filter"><label>Período</label><select id="period"><option value="6">Últimos 6 meses</option><option value="12" selected>Últimos 12 meses</option><option value="18">Últimos 18 meses</option><option value="31">Todo histórico</option></select></div>
+  <div class="filter"><label>Segmento</label><select id="segment"><option value="all">Todos</option><option>Indústria</option><option>Distribuidora</option><option>Representação</option></select></div>
+  <div class="filter"><label>Canal</label><select id="channel"><option value="all">Todos</option></select></div>
+  <div class="filter"><label>Retenção</label><select id="view"><option value="logo">Logo</option><option value="revenue">Receita</option></select></div>
+  <button class="btn" id="resetFilters">Resetar filtros</button>
+  <div class="filter-status" id="filterStatus"><span class="filter-chip filter-ok">Filtros ativos</span></div>
+</div>
+
+<section class="section" id="executive">
+  <div class="section-head"><div><h2>Resumo executivo</h2><p>O que mudou, onde está a anomalia e qual decisão isso sugere. Todos os números desta área são do cenário sintético.</p></div><span class="tag">Decision brief</span></div>
+  <div class="grid kpi-grid" id="kpis"></div>
+  <div class="diag"><div class="diagnostic" id="diagnostic"></div><div class="decision-box"><div class="mini">Recomendação ao Diretor de Operações</div><h3>Não comprar crescimento antes de corrigir ativação.</h3><p>Redirecionar parte do investimento de canais com baixa qualidade para Activation Sprint D0–D7 e ERP Activation Track; usar comportamento de produto para antecipar churn.</p></div></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">MRR & NRR · evolução</div><div class="chart" id="mrrTrend"></div></div><div class="card"><div class="kpi-label">MRR bridge · mês atual</div><div class="chart" id="waterfall"></div></div></div>
+</section>
+
+
+<section class="section" id="warroom">
+  <div class="section-head"><div><h2>Business Operations War Room</h2><p>Uma tela para o Diretor de Operações responder em minutos: o que mudou, onde a eficiência está vazando, quanto isso custa e qual decisão deve entrar na pauta.</p></div><span class="tag">Executive mode</span></div>
+  <div class="war-grid" id="warGrid"></div>
+  <div class="grid grid-2" style="margin-top:14px">
+    <div class="card"><div class="kpi-label">What changed? · decomposição da pressão sobre NRR</div><div class="change-tree" style="margin-top:13px"><div class="change-main"><small>Variação sintética · 90 dias</small><b id="nrrChange">-1,5 p.p.</b><small>efeito líquido observado no recorte</small></div><div class="change-rows" id="changeRows"></div></div></div>
+    <div class="card"><div class="kpi-label">Revenue leakage · valor que não chega ao fim do funil</div><div class="leak-grid" id="leakage" style="height:225px;margin-top:14px"></div><div class="kpi-sub" style="margin-top:10px">A perda financeira é uma ordem de grandeza sintética; a intenção é priorizar etapas e não produzir forecast oficial.</div></div>
+  </div>
+  <div class="diagnostic" style="margin-top:14px"><b>Decision rule:</b> crescer aquisição só é recomendado quando a coorte incremental mantém ativação, CAC payback e churn dentro dos guardrails definidos. Caso contrário, o orçamento migra para correção do gargalo dominante.</div>
+</section>
+
+<section class="section" id="hypotheses">
+  <div class="section-head"><div><h2>Hipóteses antes das conclusões</h2><p>O case registra o que foi testado, inclusive hipóteses rejeitadas ou inconclusivas. Isso evita escolher uma narrativa depois de olhar o resultado.</p></div><span class="tag">Investigação</span></div>
+  <div class="hypo-grid" id="hypothesesGrid"></div>
+</section>
+
+<section class="section" id="growth">
+  <div class="section-head"><div><h2>Growth system</h2><p>Decomposição do problema aberto em uma árvore de métricas: aquisição → ativação → retenção → expansão → eficiência econômica.</p></div><span class="tag">Metric tree</span></div>
+  <div class="metric-tree" id="metricTree"></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">Funil da janela selecionada</div><div class="funnel" id="funnel"></div></div><div class="card"><div class="kpi-label">Leitura executiva do funil</div><div id="funnelInsight" style="margin-top:14px;line-height:1.65;color:var(--muted)"></div></div></div>
+</section>
+
+<section class="section" id="acquisition">
+  <div class="section-head"><div><h2>Aquisição: volume não é qualidade</h2><p>Canal é avaliado pelo valor da coorte — conversão, CAC, ativação, TTFV e churn early-life — e não apenas por leads ou vendas.</p></div><span class="tag">CAC + cohort quality</span></div>
+  <div class="grid grid-2"><div class="card"><div class="kpi-label">CAC × conversão · bolha = volume</div><div class="chart lg" id="channelScatter"></div></div><div class="card"><div class="kpi-label">Qualidade por canal</div><div class="chart lg" id="channelQuality"></div></div></div>
+  <div class="table-wrap" style="margin-top:14px"><table id="channelTable"><thead><tr><th>Canal</th><th>Leads</th><th>Trial→Paid</th><th>CAC</th><th>Ativação</th><th>TTFV</th><th>Churn D90</th><th>LTV:CAC</th><th>Qualidade</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+
+<section class="section" id="pipeline">
+  <div class="section-head"><div><h2>Pipeline & Forecast Intelligence</h2><p>O CRM deixa de ser um repositório e vira um sistema de decisão: coverage, stage aging, win rate, velocidade, forecast calibration e risco por coorte comercial.</p></div><span class="tag">Sales Ops + RevOps</span></div>
+  <div class="ops-matrix" id="pipelineKpis"></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">Pipeline por estágio · valor × aging</div><div class="chart lg" id="pipelineStages"></div></div><div class="card"><div class="kpi-label">Forecast accuracy · commit vs realizado</div><div class="chart lg" id="forecastAccuracy"></div></div></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">Leakage por estágio</div><div id="pipelineLeakage" style="margin-top:12px"></div></div><div class="card"><div class="diagnostic"><b>Leitura operacional:</b> oportunidades não devem ser priorizadas apenas por valor. O score combina fit, tempo no estágio, atividade recente, probabilidade calibrada e custo de capacidade comercial para identificar pipeline inflado e gargalos de execução.</div></div></div>
+</section>
+
+<section class="section" id="activation">
+  <div class="section-head"><div><h2>Ativação & Time-to-First-Value</h2><p>O objetivo é identificar comportamentos que antecedem valor — e não criar um score arbitrário de uso.</p></div><span class="tag">D0–D7</span></div>
+  <div class="grid grid-3">
+    <div class="card"><div class="kpi-label">TTFV mediano</div><div class="kpi-value" id="ttfvBig">3,8 dias</div><div class="kpi-sub">Meta proposta: ≤ 3,0 dias</div></div>
+    <div class="card"><div class="kpi-label">Ativação no trial</div><div class="kpi-value" id="activationBig">63,4%</div><div class="kpi-sub">Critério: 3 sinais de valor atingidos</div></div>
+    <div class="card"><div class="kpi-label">Trial → Paid</div><div class="kpi-value" id="trialPaidBig">27,6%</div><div class="kpi-sub">Conversão condicionada por ICP</div></div>
+  </div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">Eventos de ativação × probabilidade de conversão</div><div class="chart" id="activationEvents"></div></div><div class="card"><div class="kpi-label">Cadeia de causa provável</div><div style="margin-top:18px;line-height:1.7"><b style="color:var(--purple)">Canal de baixa qualidade</b> → menor fit → onboarding mais longo → TTFV alto → menor ativação → churn early-life.<br><br><span style="color:var(--muted)">A cadeia não é tratada como causalidade comprovada. A/B e análise por coorte são usados para testar as intervenções.</span></div></div></div>
+</section>
+
+<section class="section" id="retention">
+  <div class="section-head"><div><h2>Retenção: quando a deterioração começou?</h2><p>Coortes e survival analysis evitam misturar clientes maduros com clientes recentes e ajudam a localizar mudanças estruturais.</p></div><span class="tag">Cohorts + survival</span></div>
+  <div class="grid grid-2"><div class="card"><div class="kpi-label">Logo retention por coorte</div><div class="heatmap" id="cohortHeatmap"></div></div><div class="card"><div class="kpi-label">Sobrevivência por comportamento</div><div class="chart lg" id="survival"></div></div></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">NRR / GRR</div><div class="chart" id="retentionTrend"></div></div><div class="card"><div class="diagnostic"><b>Leitura:</b> o problema não está distribuído de forma uniforme. Coortes recentes adquiridas em canais de menor fit chegam ao M3 com retenção inferior; o gap se amplia quando a conta não ativa ou não conecta ERP.</div></div></div>
+</section>
+
+<section class="section" id="churn">
+  <div class="section-head"><div><h2>Churn: causa raiz, não lista de cancelados</h2><p>Modelo preditivo é usado como ferramenta de investigação. O foco é explicar sinais acionáveis e cruzá-los com evidência qualitativa.</p></div><span class="tag">Quant + qual</span></div>
+  <div class="grid grid-2"><div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><div><div class="kpi-label">Drivers do modelo</div><div class="kpi-sub">Gradient Boosting · AUC sintético 0,86</div></div><span class="pill purple">Target: churn D120</span></div><div class="chart lg" id="drivers"></div></div><div class="card"><div class="kpi-label">Evidence ladder</div><div id="evidenceLadder" style="margin-top:14px"></div></div></div>
+  <div class="quote-grid" id="qualThemes" style="margin-top:14px"></div>
+  <div class="card" style="margin-top:14px"><div class="kpi-label">Root cause statement</div><div class="diagnostic" style="margin-top:10px"><b>Principal hipótese sustentada:</b> parte do churn early-life nasce antes do CS: aquisição de menor fit aumenta fricção no onboarding, que alonga TTFV e reduz adoção. O cancelamento é o último evento da cadeia, não o primeiro.</div></div>
+</section>
+
+
+<section class="section" id="operations">
+  <div class="section-head"><div><h2>Eficiência & produtividade operacional</h2><p>A vaga não termina em growth analytics. Esta camada mede velocidade, capacidade, aging, rework, handoffs e custo de servir — os gargalos que fazem uma operação B2B SaaS crescer mais caro.</p></div><span class="tag">Operational efficiency</span></div>
+  <div class="ops-matrix" id="opsMatrix"></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">Bottleneck Pareto · horas perdidas / mês</div><div class="chart lg" id="bottleneckPareto"></div></div><div class="card"><div class="kpi-label">Capacity stress · demanda / capacidade</div><div class="chart lg" id="capacityStress"></div></div></div>
+  <div class="card" style="margin-top:14px"><div class="kpi-label">Perguntas que a análise operacional responde</div><div class="grid grid-3" style="margin-top:12px"><div><b>Sales Ops</b><p style="color:var(--muted);line-height:1.5">Qual canal ocupa mais capacidade comercial por cliente de boa qualidade? Onde o aging de oportunidade cresce?</p></div><div><b>CS / Onboarding</b><p style="color:var(--muted);line-height:1.5">Qual handoff aumenta TTFV? Em qual segmento a carteira por CSM já produz risco operacional?</p></div><div><b>Support / Integração</b><p style="color:var(--muted);line-height:1.5">Quais tipos de integração geram rework e repetição de ticket antes do churn?</p></div></div></div>
+</section>
+
+<section class="section" id="processes">
+  <div class="section-head"><div><h2>Process Intelligence · 12 mapeamentos</h2><p>Doze processos AS-IS/TO-BE construídos sobre a operação sintética da Nexora. Cada mapa traz owner, KPI, lead time, leakage, gargalo, automação potencial e desenho futuro, conectando processo diretamente aos resultados de receita e experiência.</p></div><span class="tag">BPMN + processo</span></div>
+  <div class="process-shell">
+    <div class="process-toolbar"><label style="font-size:10px;font-weight:900;color:var(--muted);text-transform:uppercase">Processo</label><select id="processSelect"></select><button class="btn primary active-mode" id="btnCompare">Comparar AS-IS × TO-BE</button><button class="btn" id="btnAsIs">AS-IS</button><button class="btn" id="btnToBe">TO-BE</button><span class="pill purple" id="processCounter">1 / 12</span><span class="process-mode-note">Fluxos desenhados em BPMN 2.0 com pool, raias, eventos, tarefas, gateways e sequence flows.</span></div>
+    <div class="process-meta" id="processMeta"></div>
+    <div class="p-head"><div class="bpmn-legend-v7">
+<div class="bpmn-leg"><svg viewBox="0 0 24 18"><circle cx="12" cy="9" r="6" fill="white" stroke="#663991" stroke-width="1.5"/></svg>Evento inicial</div>
+<div class="bpmn-leg"><svg viewBox="0 0 24 18"><rect x="2" y="3" width="20" height="12" rx="3" fill="white" stroke="#663991" stroke-width="1.5"/></svg>Tarefa</div>
+<div class="bpmn-leg"><svg viewBox="0 0 24 18"><path d="M12 2 L20 9 L12 16 L4 9 Z" fill="white" stroke="#663991" stroke-width="1.5"/></svg>Gateway XOR</div>
+<div class="bpmn-leg"><svg viewBox="0 0 24 18"><circle cx="12" cy="9" r="6" fill="white" stroke="#663991" stroke-width="2.5"/></svg>Evento final</div>
+<div class="bpmn-leg"><svg viewBox="0 0 30 18"><path d="M2 9 H25" stroke="#663991" stroke-width="1.5"/><path d="M25 6 L29 9 L25 12" fill="none" stroke="#663991" stroke-width="1.5"/></svg>Sequence flow</div>
+<div class="bpmn-leg"><svg viewBox="0 0 30 18"><path d="M2 9 H25" stroke="#663991" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M25 6 L29 9 L25 12" fill="none" stroke="#663991" stroke-width="1.5"/></svg>Mensagem / espera</div>
+</div><div class="bpmn-stamp">BPMN 2.0 · práticas BPM CBOK · estética Bizagi/Visio</div></div>
+<div class="asisto-wrap" id="processDelta"></div>
+    <div class="map-wrap" id="processMap"></div>
+    <div class="process-note"><div id="processDiagnosis"></div><div id="processRecommendation"></div></div>
+  </div>
+  <div class="process-inventory" id="processInventory"></div>
+</section>
+
+
+<section class="section" id="processportfolio">
+  <div class="section-head"><div><h2>Process Mining & Portfolio de Melhoria</h2><p>Além do desenho AS-IS/TO-BE, o event log mede variantes, conformidade, espera, loops de retrabalho, touchless rate e potencial de automação. O portfólio prioriza processos pelo impacto no negócio.</p></div><span class="tag">Event log + controls</span></div>
+  <div class="grid grid-4" id="processMiningKpis"></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">Priority score por processo</div><div class="chart lg" id="processPriorityChart"></div></div><div class="card"><div class="kpi-label">Automation readiness × control risk</div><div class="chart lg" id="automationReadiness"></div></div></div>
+  <div class="table-wrap" style="margin-top:14px"><table><thead><tr><th>Processo</th><th>Owner</th><th>Lead time</th><th>Leakage</th><th>Variantes</th><th>Conformance</th><th>Automation</th><th>Control risk</th><th>Priority</th></tr></thead><tbody id="processPortfolioTable"></tbody></table></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">Top process variants</div><div id="processVariants"></div></div><div class="card"><div class="kpi-label">RACI + controles críticos</div><div id="raciControls"></div></div></div>
+</section>
+
+<section class="section" id="crmops">
+  <div class="section-head"><div><h2>CRM Operations & Customer 360</h2><p>Modelo inspirado em uma operação de CRM complexa: histórico de estágio, atividades, campanhas, contas e handoffs. A análise conecta aquisição, venda, adoção, suporte e receita na mesma entidade cliente.</p></div><span class="tag">CRM + RevOps</span></div>
+  <div class="crm-model" id="crmModel"></div>
+  <div class="c360" style="margin-top:14px"><div class="account-card" id="accountCard"></div><div class="card"><div class="kpi-label">Account timeline · sinais antes do risco</div><div class="timeline-events" id="accountTimeline" style="margin-top:13px"></div></div></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">Handoff quality</div><div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Handoff</th><th>SLA</th><th>P90</th><th>Rework</th><th>Efeito</th></tr></thead><tbody id="handoffTable"></tbody></table></div></div><div class="card"><div class="kpi-label">Next Best Action</div><div class="diagnostic" id="nbaBox" style="margin-top:10px"></div></div></div>
+</section>
+
+
+<section class="section" id="voc">
+  <div class="section-head"><div><h2>Voice of Customer & Qualitative Intelligence</h2><p>Tickets, notas de CSM, motivos de perda, NPS e cancelamentos são tratados como evidência de negócio. Temas qualitativos são cruzados com coortes, MRR, estágio e comportamento de produto.</p></div><span class="tag">Quant + qual</span></div>
+  <div class="grid grid-4" id="vocKpis"></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">Temas × incidência</div><div class="chart lg" id="vocThemes"></div></div><div class="card"><div class="kpi-label">Tema × risco de churn</div><div class="chart lg" id="vocRisk"></div></div></div>
+  <div class="grid grid-3" id="vocEvidence" style="margin-top:14px"></div>
+</section>
+
+<section class="section" id="experiment">
+  <div class="section-head"><div><h2>Experimentation Lab</h2><p>Recomendação só escala quando há uma forma de medir o efeito. O experimento controla o risco de confundir correlação com intervenção.</p></div><span class="tag">A/B test</span></div>
+  <div class="exp-grid" id="experimentGrid"></div>
+  <div class="card" style="margin-top:14px"><div class="kpi-label">Design</div><div class="grid grid-3" style="margin-top:12px"><div><b>Hipótese</b><p style="color:var(--muted);line-height:1.5">Contato contextual em até 24h após sinal de fricção reduz TTFV e aumenta Paid Conversion.</p></div><div><b>Primary metric</b><p style="color:var(--muted);line-height:1.5">Trial→Paid. Secundárias: TTFV, activation rate, custo por ativação.</p></div><div><b>Guardrails</b><p style="color:var(--muted);line-height:1.5">Churn D30, tickets adicionais e desconto médio.</p></div></div></div>
+</section>
+
+<section class="section" id="decisions">
+  <div class="section-head"><div><h2>O que eu recomendaria decidir</h2><p>Priorização combina impacto financeiro, confiança da evidência, esforço e tempo para captura de valor.</p></div><span class="tag">Opportunity sizing</span></div>
+  <div class="grid grid-2"><div class="card"><div class="kpi-label">Top iniciativas</div><div id="recommendations"></div></div><div class="card"><div class="kpi-label">Impacto × esforço</div><div class="chart lg" id="priorityMatrix"></div></div></div>
+  <div class="card" style="margin-top:14px"><div class="section-head" style="margin-bottom:12px"><div><h2 style="font-size:20px">Decision simulator</h2><p>Cenário incremental de 12 meses. Cenário sintético de decisão; não representa forecast de empresa real.</p></div></div><div class="simulator"><div>
+    <div class="control"><div class="control-head"><span>Redução churn mensal</span><b id="vChurn">0,4 p.p.</b></div><input id="sChurn" type="range" min="0" max="0.8" step="0.1" value="0.4"></div>
+    <div class="control"><div class="control-head"><span>Ganho de ativação</span><b id="vAct">+4,0 p.p.</b></div><input id="sAct" type="range" min="0" max="8" step="0.5" value="4"></div>
+    <div class="control"><div class="control-head"><span>Expansion MRR</span><b id="vExp">+5%</b></div><input id="sExp" type="range" min="0" max="10" step="1" value="5"></div>
+    <div class="control"><div class="control-head"><span>Redução de CAC</span><b id="vCac">-8%</b></div><input id="sCac" type="range" min="0" max="20" step="1" value="8"></div>
+  </div><div><div class="sim-out"><div class="sim-kpi"><small>ARR incremental</small><b id="simArr"></b></div><div class="sim-kpi"><small>MRR preservado</small><b id="simPreserved"></b></div><div class="sim-kpi"><small>NRR cenário</small><b id="simNrr"></b></div><div class="sim-kpi"><small>CAC payback</small><b id="simPayback"></b></div></div><div class="sim-note">O simulador evita falsa precisão: aplica elasticidades explícitas e serve para priorização/ordem de grandeza. A versão de produção usaria coortes, margem de contribuição e intervalos de incerteza.</div></div></div></div>
+  <div class="timeline" style="margin-top:14px"><div class="phase"><div class="period">0–30 dias</div><h3>Diagnóstico operacional</h3><ul><li>Fechar definição de ativação e TTFV.</li><li>Instrumentar eventos críticos.</li><li>Reconciliar CRM, billing e produto.</li><li>Definir ICP por valor de coorte.</li></ul></div><div class="phase"><div class="period">31–60 dias</div><h3>Experimentar</h3><ul><li>Activation Sprint nos canais críticos.</li><li>ERP Track em contas elegíveis.</li><li>Health Score comportamental.</li><li>A/B com guardrails.</li></ul></div><div class="phase"><div class="period">61–90 dias</div><h3>Escalar / parar</h3><ul><li>Escalar iniciativas com uplift.</li><li>Rebalancear budget de aquisição.</li><li>Playbooks por segmento.</li><li>Ritual mensal de decision review.</li></ul></div></div>
+</section>
+
+
+<section class="section" id="governance">
+  <div class="section-head"><div><h2>Operating Governance & Decision System</h2><p>O objetivo não é produzir análises isoladas: é criar um mecanismo recorrente em que cada decisão tenha hipótese, owner, métrica de efeito, prazo e critério de parar, iterar ou escalar.</p></div><span class="tag">Operating cadence</span></div>
+  <div class="grid grid-4" id="governanceKpis"></div>
+  <div class="grid grid-2" style="margin-top:14px"><div class="card"><div class="kpi-label">Cadência de decisão</div><div id="governanceCadence"></div></div><div class="card"><div class="kpi-label">Decision log</div><div id="decisionLog"></div></div></div>
+  <div class="card" style="margin-top:14px"><div class="kpi-label">Ritual executivo</div><div class="decision-loop"><div><b>1 · Detect</b><span>O que mudou?</span></div><i>→</i><div><b>2 · Diagnose</b><span>Por que mudou?</span></div><i>→</i><div><b>3 · Size</b><span>Quanto vale?</span></div><i>→</i><div><b>4 · Decide</b><span>O que fazer?</span></div><i>→</i><div><b>5 · Learn</b><span>Funcionou?</span></div></div></div>
+</section>
+
+<section class="section" id="method">
+  <div class="section-head"><div><h2>Método, dados e confiabilidade</h2><p>Antes de interpretar qualquer KPI, o case explicita qualidade, definição e limitações. Números operacionais são simulados exclusivamente para estudo.</p></div><span class="tag">Trust the data?</span></div>
+  <div class="grid grid-2"><div class="card"><div class="kpi-label">Data Reliability Score</div><div class="kpi-value">96,2%</div><div id="qualityTable" style="margin-top:12px"></div></div><div class="card"><div class="kpi-label">Princípios analíticos</div><ul style="line-height:1.8;color:var(--muted);padding-left:18px"><li>Não confundir associação com causalidade.</li><li>Coortes antes de médias agregadas.</li><li>Receita e logo retention analisados separadamente.</li><li>CAC por canal só é comparável com janela e atribuição definidas.</li><li>Churn de clientes reativados tratado de forma explícita.</li><li>Modelos devem produzir ação, não apenas score.</li><li>Processos são medidos por lead time, aging, rework, SLA, throughput e leakage.</li><li>Mapas AS-IS/TO-BE são hipóteses operacionais validadas com event logs e entrevistas.</li><li>Conclusões carregam grau de confiança e limitações.</li></ul></div></div>
+  <div class="card" style="margin-top:14px"><div class="kpi-label">Arquitetura analítica proposta</div><div class="arch" style="margin-top:12px"><div class="arch-node"><b>Fontes</b><span>CRM / billing / produto / suporte / CS / marketing / process events</span></div><div class="arrow">→</div><div class="arch-node"><b>Raw</b><span>Eventos imutáveis + snapshots + qualidade</span></div><div class="arrow">→</div><div class="arch-node"><b>Transformação</b><span>SQL + Python + dbt tests</span></div><div class="arrow">→</div><div class="arch-node"><b>Marts</b><span>Customer 360 / Revenue / Acquisition / Retention</span></div><div class="arrow">→</div><div class="arch-node"><b>Analytics</b><span>Cohorts / survival / experimentos / churn drivers / process mining</span></div><div class="arrow">→</div><div class="arch-node"><b>Decision layer</b><span>Memo executivo / sizing / priorização / simulator</span></div></div></div>
+</section>
+<footer class="footer"><strong>Nexora Business Operations Lab</strong> · empresa fictícia e dados 100% sintéticos. O projeto demonstra Business Operations, SaaS B2B, CRM/RevOps, estatística aplicada, Process Intelligence, governança operacional e tradução de evidências em decisões executivas.</footer>
+</div></div>
+<script src="assets/data.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body></html>

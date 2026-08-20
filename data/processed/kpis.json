@@ -1,0 +1,15 @@
+{
+  "last_month": "2026-07-01",
+  "ending_mrr": 4990715.07,
+  "arr": 59888580.85,
+  "active_customers": 2317,
+  "arpa": 2153.96,
+  "nrr": 0.9947,
+  "grr": 0.9917,
+  "customer_churn_rate": 0.0102,
+  "ltv_cac": 237.28,
+  "cac_payback_months": 0.5,
+  "mrr_growth_mom": 0.0275,
+  "product_adoption_score_avg": 81.1,
+  "data_reliability_score": 93.4
+}

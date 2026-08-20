@@ -1,0 +1,33 @@
+{
+  "total_source_bytes": 219387,
+  "languages": {
+    "JavaScript": {
+      "bytes": 86272,
+      "pct": 39.3
+    },
+    "Python": {
+      "bytes": 32315,
+      "pct": 14.7
+    },
+    "CSS": {
+      "bytes": 30085,
+      "pct": 13.7
+    },
+    "HTML": {
+      "bytes": 29155,
+      "pct": 13.3
+    },
+    "BPMN/XML": {
+      "bytes": 16760,
+      "pct": 7.6
+    },
+    "SQL": {
+      "bytes": 14519,
+      "pct": 6.6
+    },
+    "Jupyter Notebook": {
+      "bytes": 10281,
+      "pct": 4.7
+    }
+  }
+}

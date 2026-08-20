@@ -1,0 +1,1333 @@
+account_id,source,theme,comment
+100003,Churn,Preço,O valor ficou pesado para o momento da empresa
+100008,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100009,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100017,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100025,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100027,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+100028,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+100030,Churn,Preço,O valor ficou pesado para o momento da empresa
+100035,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+100036,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+100053,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100054,Churn,Preço,O valor ficou pesado para o momento da empresa
+100058,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100063,Churn,Preço,O valor ficou pesado para o momento da empresa
+100065,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+100070,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100071,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100072,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100074,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100086,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100087,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+100091,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100092,Churn,Preço,Precisamos cortar custos esse trimestre
+100094,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100095,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100103,Churn,Preço,O valor ficou pesado para o momento da empresa
+100104,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100106,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100108,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+100110,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+100111,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100117,Churn,Preço,O valor ficou pesado para o momento da empresa
+100120,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100131,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100145,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100147,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100148,Churn,Concorrente,Fechamos pacote com fornecedor atual
+100152,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100155,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100157,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+100166,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+100167,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100168,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100169,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100170,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100172,Churn,Preço,Precisamos cortar custos esse trimestre
+100178,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+100183,Churn,Preço,Precisamos cortar custos esse trimestre
+100187,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+100190,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100191,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100196,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+100197,Churn,Preço,O valor ficou pesado para o momento da empresa
+100204,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100205,Churn,Preço,O valor ficou pesado para o momento da empresa
+100206,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100209,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100213,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+100221,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100223,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100230,Churn,Preço,Precisamos cortar custos esse trimestre
+100241,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+100242,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100245,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100246,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100251,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100252,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+100253,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100254,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100257,Churn,Concorrente,Fechamos pacote com fornecedor atual
+100271,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100275,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+100286,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100292,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100293,Churn,Preço,O valor ficou pesado para o momento da empresa
+100299,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100300,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100303,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100304,Churn,Preço,O valor ficou pesado para o momento da empresa
+100307,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+100319,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100330,Churn,Concorrente,Fechamos pacote com fornecedor atual
+100331,Churn,Preço,O valor ficou pesado para o momento da empresa
+100337,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100342,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100355,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+100357,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100360,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100361,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100366,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100370,Churn,Concorrente,Fechamos pacote com fornecedor atual
+100377,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100379,Churn,Preço,O valor ficou pesado para o momento da empresa
+100388,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100389,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100392,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100394,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100397,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100400,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100404,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100411,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100415,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100416,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100419,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+100430,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100433,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100447,Churn,Preço,Precisamos cortar custos esse trimestre
+100449,Churn,Concorrente,Fechamos pacote com fornecedor atual
+100455,Churn,Concorrente,Fechamos pacote com fornecedor atual
+100456,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100470,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100475,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100481,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100485,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+100487,Churn,Preço,O valor ficou pesado para o momento da empresa
+100490,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100492,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+100495,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100496,Churn,Preço,Precisamos cortar custos esse trimestre
+100499,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100501,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100503,Churn,Concorrente,Fechamos pacote com fornecedor atual
+100506,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100507,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100519,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100525,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100530,Churn,Preço,O valor ficou pesado para o momento da empresa
+100532,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+100536,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+100538,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100543,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100549,Churn,Preço,O valor ficou pesado para o momento da empresa
+100552,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100558,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100559,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100561,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100567,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100570,Churn,Preço,Precisamos cortar custos esse trimestre
+100575,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100583,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100604,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+100609,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100614,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100617,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100631,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100632,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100634,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100646,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100653,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100660,Churn,Preço,O valor ficou pesado para o momento da empresa
+100662,Churn,Preço,Precisamos cortar custos esse trimestre
+100665,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100666,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100671,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+100672,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100673,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100675,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100694,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100698,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100701,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100710,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100715,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100716,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100725,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100727,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+100728,Churn,Preço,O valor ficou pesado para o momento da empresa
+100735,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+100740,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100742,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+100745,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100746,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100754,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100762,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100764,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+100790,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100797,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+100809,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100828,Churn,Concorrente,Fechamos pacote com fornecedor atual
+100831,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100834,Churn,Preço,Precisamos cortar custos esse trimestre
+100838,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+100846,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100851,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100862,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100865,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+100866,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100869,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+100871,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+100872,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100877,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100887,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100888,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100892,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+100895,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100896,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100901,Churn,Preço,O valor ficou pesado para o momento da empresa
+100911,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+100912,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100915,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100917,Churn,Concorrente,Fechamos pacote com fornecedor atual
+100923,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+100924,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100925,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+100927,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+100930,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100945,Churn,Preço,Precisamos cortar custos esse trimestre
+100948,Churn,Preço,O valor ficou pesado para o momento da empresa
+100960,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100962,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+100964,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+100969,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100975,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+100983,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+100986,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+100988,Churn,Concorrente,Fechamos pacote com fornecedor atual
+100993,Churn,Preço,Precisamos cortar custos esse trimestre
+100997,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+100999,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101004,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101016,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101024,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+101025,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101028,Churn,Concorrente,Fechamos pacote com fornecedor atual
+101029,Churn,Preço,Precisamos cortar custos esse trimestre
+101037,Churn,Concorrente,Fechamos pacote com fornecedor atual
+101039,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+101042,Churn,Preço,O valor ficou pesado para o momento da empresa
+101050,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101060,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101067,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+101069,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101084,Churn,Preço,O valor ficou pesado para o momento da empresa
+101092,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101093,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101095,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+101097,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101102,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+101108,Churn,Preço,O valor ficou pesado para o momento da empresa
+101109,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+101112,Churn,Preço,Precisamos cortar custos esse trimestre
+101128,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+101136,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+101138,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101140,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+101144,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101148,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+101150,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101151,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101153,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+101157,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101161,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101169,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101175,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+101178,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101195,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+101200,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101216,Churn,Preço,Precisamos cortar custos esse trimestre
+101225,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101229,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101230,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+101233,Churn,Preço,O valor ficou pesado para o momento da empresa
+101243,Churn,Preço,Precisamos cortar custos esse trimestre
+101245,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+101249,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101250,Churn,Concorrente,Fechamos pacote com fornecedor atual
+101262,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+101263,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101266,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+101269,Churn,Concorrente,Fechamos pacote com fornecedor atual
+101270,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101275,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101276,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101277,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101279,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101280,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+101285,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+101297,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101299,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101314,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101319,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+101323,Churn,Preço,O valor ficou pesado para o momento da empresa
+101324,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101330,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101344,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101345,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+101354,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101355,Churn,Preço,O valor ficou pesado para o momento da empresa
+101365,Churn,Preço,O valor ficou pesado para o momento da empresa
+101370,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101371,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101373,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101400,Churn,Preço,O valor ficou pesado para o momento da empresa
+101412,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101418,Churn,Preço,O valor ficou pesado para o momento da empresa
+101419,Churn,Preço,Precisamos cortar custos esse trimestre
+101420,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101421,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+101430,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101442,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101444,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101450,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+101461,Churn,Preço,O valor ficou pesado para o momento da empresa
+101465,Churn,Concorrente,Fechamos pacote com fornecedor atual
+101471,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101472,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101486,Churn,Preço,Precisamos cortar custos esse trimestre
+101492,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101494,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+101501,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101503,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101505,Churn,Concorrente,Fechamos pacote com fornecedor atual
+101507,Churn,Preço,O valor ficou pesado para o momento da empresa
+101509,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+101514,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+101517,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101518,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101521,Churn,Preço,Precisamos cortar custos esse trimestre
+101528,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101530,Churn,Concorrente,Fechamos pacote com fornecedor atual
+101541,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+101545,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101548,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101556,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101557,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101562,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101573,Churn,Preço,Precisamos cortar custos esse trimestre
+101574,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+101584,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+101587,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+101597,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101598,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+101611,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101631,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+101632,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101639,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101652,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101658,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+101664,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101688,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101689,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+101699,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+101706,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101726,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101729,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+101734,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101737,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101741,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+101758,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101761,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101764,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101769,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101778,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101783,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+101799,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101812,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101831,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+101844,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+101847,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101851,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+101861,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101875,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101880,Churn,Preço,O valor ficou pesado para o momento da empresa
+101888,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+101911,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+101912,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+101925,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101928,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101932,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+101937,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+101940,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+101943,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+101951,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101954,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+101963,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+101978,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+101989,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+101994,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+101999,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+102019,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+102059,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+102083,Churn,Preço,O valor ficou pesado para o momento da empresa
+102085,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+102090,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+102098,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+102102,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+102103,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+102116,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+102126,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+102127,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+102136,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+102146,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+102166,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+102174,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+102201,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+102210,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+102220,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+102233,Churn,Preço,O valor ficou pesado para o momento da empresa
+102240,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+102305,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+102310,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+102311,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+102317,Churn,Concorrente,Optamos por outra solução que já vinha no ERP
+102328,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+102331,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+102336,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+102337,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+102341,Churn,Baixa adoção,Equipe não encaixou o sistema na rotina de vendas
+102356,Churn,Preço,O valor ficou pesado para o momento da empresa
+102358,Churn,Preço,O valor ficou pesado para o momento da empresa
+102365,Churn,Dificuldade de integração,Alguns pedidos precisaram de retrabalho no ERP
+102379,Churn,Preço,Precisamos cortar custos esse trimestre
+102382,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+102387,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+102416,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+102426,Churn,Atendimento/suporte,Faltou orientação para configurar corretamente
+102429,Churn,Sem fit com operação,Não tínhamos processo comercial suficiente para aproveitar
+102443,Churn,Baixa adoção,Representantes continuaram no WhatsApp e planilhas
+102457,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+102465,Churn,Preço,O valor ficou pesado para o momento da empresa
+102480,Churn,Sem fit com operação,Nossa operação é menor do que imaginávamos
+102483,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+102486,Churn,Atendimento/suporte,Precisamos de respostas mais rápidas no onboarding
+102487,Churn,Preço,Precisamos cortar custos esse trimestre
+102491,Churn,Mudança de processo,A operação comercial mudou e pausamos o projeto
+102533,Churn,Dificuldade de integração,Integração com ERP demorou mais que o esperado
+102549,Churn,Mudança de processo,Mudamos a forma de vender e reduzimos ferramentas
+102566,Churn,Baixa adoção,Usamos pouco depois do treinamento inicial
+102573,Churn,Concorrente,Fechamos pacote com fornecedor atual
+102589,Churn,Preço,Precisamos cortar custos esse trimestre
+102606,Churn,Dificuldade de integração,Cadastro de produto e cliente ficou confuso no começo
+102631,Churn,Preço,O valor ficou pesado para o momento da empresa
+102704,Churn,Concorrente,Fechamos pacote com fornecedor atual
+101824,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101485,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101589,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100613,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100466,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100477,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101414,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101410,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101268,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100957,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100845,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100755,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100956,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+100572,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102398,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102670,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102193,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100022,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100533,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100306,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101552,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+100141,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102231,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101926,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101189,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100836,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102251,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100711,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101294,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100160,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100590,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100332,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100153,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100555,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100146,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101488,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101944,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102481,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102121,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101991,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102721,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101817,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101139,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101845,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102088,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100522,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100335,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101146,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100823,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100878,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100757,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102646,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101663,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101527,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100005,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100647,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101312,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100291,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100290,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101423,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102062,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100678,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102122,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101363,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102045,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102581,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102246,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100004,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100460,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101931,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101223,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100977,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100371,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101879,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100340,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102110,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101641,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101988,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100589,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102074,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101300,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102594,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101129,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101096,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101804,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102313,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100478,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102555,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102364,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102584,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102418,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100968,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101065,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102708,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101701,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101820,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101490,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100429,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100814,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102739,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101990,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102291,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100107,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100702,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101353,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102556,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101439,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100431,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102274,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102661,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101604,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101385,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102266,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100978,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101425,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102292,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101386,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100926,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102241,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101460,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101493,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100849,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101752,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102477,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100704,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102723,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101053,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100173,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100843,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100618,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101948,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102160,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102093,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100883,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100853,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101089,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102467,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102278,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102700,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101255,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102054,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100657,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102262,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100181,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100900,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102340,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101049,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102540,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100899,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100829,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100513,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100177,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101950,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101748,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100621,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100446,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101961,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100841,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100186,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102742,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100039,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102309,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100668,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100289,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100482,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102559,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101686,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101856,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102402,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100947,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100566,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100516,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101259,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101458,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100055,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102567,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102592,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100891,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100127,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102626,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102029,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101429,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101498,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102523,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102229,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102580,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101199,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100658,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100587,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101167,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100813,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100123,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101595,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101709,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102403,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102420,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101352,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100599,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102632,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101636,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102224,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101456,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101779,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102184,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100693,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100705,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101872,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100505,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102182,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102386,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100231,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101192,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102439,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101391,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100563,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100037,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101174,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100726,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101165,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102531,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101340,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102040,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101715,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100444,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102350,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102078,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101495,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101227,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101591,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100670,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101132,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102376,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102335,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102269,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100497,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102636,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101602,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100603,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102108,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102204,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100283,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101364,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100933,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101923,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100562,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100414,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101208,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100961,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100351,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101124,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102186,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100880,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100014,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100264,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101253,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102145,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102547,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100486,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101969,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100216,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101308,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102030,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101996,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100903,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102372,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102150,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100436,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101437,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101538,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100875,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102381,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102511,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101646,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100867,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101612,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100341,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100830,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101087,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100756,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101048,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101221,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101113,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100753,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101997,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101770,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102648,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101806,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100602,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101768,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102492,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100296,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100316,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101918,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101333,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101725,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102152,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100308,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100195,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100852,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101596,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101585,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102275,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102610,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102033,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101526,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102733,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102034,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101468,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101052,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102249,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101451,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101618,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102032,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101810,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101802,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100043,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101007,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102120,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100739,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101379,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101781,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102318,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100420,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101572,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101184,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102411,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100857,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101520,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102153,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100001,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101462,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102050,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101651,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101295,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101358,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100309,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101675,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101897,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100592,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101489,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102299,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102142,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100737,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100033,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101350,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101305,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101909,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100188,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100500,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102390,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100922,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100235,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101212,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102442,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102279,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102039,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102368,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100163,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101392,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100803,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100833,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101348,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101522,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100219,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101241,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100784,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102371,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101795,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100049,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100635,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101491,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101705,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101995,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100920,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101378,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102234,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101892,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100097,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100952,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102388,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101240,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102460,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101041,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102536,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100837,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101624,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100606,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101628,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100298,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101744,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102479,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100534,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102219,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102609,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102507,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101540,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102013,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100421,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101499,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100076,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102433,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101051,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102671,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100811,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101278,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102613,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101895,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101993,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101731,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100238,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102585,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101381,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100605,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102572,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102353,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100224,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102693,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101244,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102644,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100688,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100706,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101702,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101594,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101730,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101234,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102554,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100450,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100268,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100128,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100697,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100788,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101592,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100227,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101708,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102377,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101668,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101745,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101091,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100315,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102734,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100217,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101863,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100297,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100365,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101351,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100132,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100751,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101784,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101082,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101197,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102454,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101549,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100321,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101894,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102408,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100367,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+100980,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101111,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100272,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102214,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102065,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100544,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101610,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101776,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101855,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100684,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100510,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100240,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102109,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100913,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+100929,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100650,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101014,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102307,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100681,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101239,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102087,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101765,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101680,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100523,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102374,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101674,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101194,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102380,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100118,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102425,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101173,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+100105,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102091,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102128,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102638,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100998,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100345,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102611,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101257,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100724,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102740,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102419,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100119,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101900,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100531,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102247,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100769,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101265,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101376,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100714,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100278,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100722,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102036,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101704,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100615,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102421,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102151,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102362,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100909,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101825,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100294,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102400,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100768,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100982,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101659,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100350,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102417,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102404,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101134,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102423,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101441,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100854,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102463,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102450,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100781,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102181,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100277,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102271,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100395,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102163,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102267,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100905,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101723,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100313,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101449,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101434,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100137,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102052,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100686,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102063,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101187,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101145,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102339,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100738,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101119,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102134,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101389,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102011,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101349,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102130,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100517,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102139,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100776,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102413,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101135,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101876,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101318,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100876,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101809,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100502,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101600,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101334,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101792,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100427,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100695,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101571,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101235,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100270,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102321,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100396,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101946,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101554,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102553,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102662,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100568,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102077,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101131,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101543,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102089,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101915,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102067,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102562,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101064,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100995,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102506,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102702,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102410,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102351,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102112,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102280,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100548,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102125,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101438,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101893,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100859,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100708,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102025,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102397,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100079,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101422,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102586,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102357,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102525,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100780,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101497,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100073,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102060,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102308,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100373,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101625,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100719,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101083,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100766,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102571,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102020,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100261,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102521,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101588,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101341,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101869,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101009,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100545,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102534,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100677,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101603,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102064,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101073,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101535,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102255,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100779,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101374,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101005,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101905,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101510,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100038,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101406,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101555,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101654,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100832,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101181,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100685,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102268,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102304,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100669,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100044,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102447,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100573,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101749,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100347,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102660,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102082,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101579,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102412,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102659,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102608,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102663,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101698,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100463,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102183,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101546,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101560,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102010,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102711,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100256,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102188,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102295,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100075,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101816,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100687,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101141,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101023,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100985,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102516,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101504,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100453,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101867,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100317,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102325,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100158,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101716,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100401,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101789,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101670,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100194,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100200,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100987,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102232,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101930,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100029,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100520,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101401,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101447,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+100639,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100889,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101712,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101605,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101982,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102157,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101662,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101559,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102099,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101123,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101616,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102222,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+100334,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100815,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101427,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100346,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100265,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102415,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101219,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101717,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102200,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101183,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100750,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102639,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102623,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100817,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100759,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101238,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100175,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101655,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102042,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102178,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101003,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101172,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100601,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101720,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100484,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101732,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101878,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101719,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102277,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102628,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101000,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100770,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101921,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101767,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101478,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101524,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102437,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102185,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101614,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101898,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100870,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101512,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102432,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102156,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101665,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101477,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102216,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100822,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101013,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100989,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100445,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101032,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100114,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102290,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102649,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101206,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102018,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100607,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102366,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100940,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100125,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100643,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101755,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100040,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100550,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101213,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101332,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101500,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101807,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101038,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101321,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101383,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101105,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101671,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102283,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102345,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100476,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100109,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101558,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100452,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102180,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100362,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100082,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100955,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100648,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101935,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102293,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101871,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101260,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101001,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100943,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102395,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102066,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100023,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102244,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101532,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101690,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101793,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100443,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101502,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102028,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100129,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101771,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+101331,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100207,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101791,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102081,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101464,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102683,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100578,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101394,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101191,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100488,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102133,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101673,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101565,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100691,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102123,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+102385,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101754,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102620,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100937,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102434,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100441,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101966,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+100161,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102399,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101533,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101956,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100526,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102741,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102605,NPS/CS,Adoção em risco,O CRM ajudou no acompanhamento dos clientes
+101903,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102583,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101117,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100816,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102225,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101347,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102361,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+101104,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100676,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102334,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102490,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102149,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100015,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101721,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101367,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+100150,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102228,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+100124,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102470,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102422,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102235,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100493,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+101122,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102256,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102132,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101008,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101061,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102068,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+102175,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+100359,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102680,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101286,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101854,NPS/CS,Valor percebido,O CRM ajudou no acompanhamento dos clientes
+101836,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+102438,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+102209,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100440,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos
+102464,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100048,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102159,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+100835,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102001,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+101463,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101154,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+100233,NPS/CS,Valor percebido,Precisamos engajar mais representantes no uso diário
+102276,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+101885,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+100894,NPS/CS,Valor percebido,Ainda falta evoluir a integração com o ERP
+102747,NPS/CS,Adoção em risco,O time ganhou tempo na emissão de pedidos
+101608,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100610,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+101796,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102731,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+100720,NPS/CS,Adoção em risco,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102428,NPS/CS,Adoção em risco,Precisamos engajar mais representantes no uso diário
+100226,NPS/CS,Valor percebido,Pedidos ficaram mais padronizados e fáceis de acompanhar
+102726,NPS/CS,Adoção em risco,Ainda falta evoluir a integração com o ERP
+102757,NPS/CS,Valor percebido,O time ganhou tempo na emissão de pedidos

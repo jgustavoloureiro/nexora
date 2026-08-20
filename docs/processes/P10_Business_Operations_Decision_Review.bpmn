@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" id="Definitions_P10" targetNamespace="https://example.org/nexora-case">
+  <bpmn:process id="Process_P10" name="Business Operations Decision Review · TO-BE (case hipotético)" isExecutable="false">
+    <bpmn:documentation>Estudo independente. Não representa processo interno oficial da Nexora. Owner hipotético: Director Ops / BizOps. KPI: Decision lead time.</bpmn:documentation>
+    <bpmn:startEvent id="StartEvent_1" name="Início" />
+    <bpmn:task id="Task_1" name="Decision memo" />
+    <bpmn:task id="Task_2" name="Sizing + confidence" />
+    <bpmn:task id="Task_3" name="Prioriza 3 ações" />
+    <bpmn:task id="Task_4" name="Executa experimento" />
+    <bpmn:task id="Task_5" name="Review efeito" />
+    <bpmn:endEvent id="EndEvent_1" name="Fim" />
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="StartEvent_1" targetRef="Task_1" />
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="Task_1" targetRef="Task_2" />
+    <bpmn:sequenceFlow id="Flow_3" sourceRef="Task_2" targetRef="Task_3" />
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="Task_3" targetRef="Task_4" />
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="Task_4" targetRef="Task_5" />
+    <bpmn:sequenceFlow id="Flow_6" sourceRef="Task_5" targetRef="EndEvent_1" />
+  </bpmn:process>
+</bpmn:definitions>

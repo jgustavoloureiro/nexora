@@ -1,0 +1,61 @@
+segment,source,stage,opportunities,pipeline_mrr,aged_pipeline_mrr,avg_days
+Distribuidora,Busca Paga,Demo,15,31650,14820,34.666666666666664
+Distribuidora,Busca Paga,Discovery,10,10300,8420,47.9
+Distribuidora,Busca Paga,Negotiation,9,13810,3960,32.333333333333336
+Distribuidora,Busca Paga,Proposal,10,18300,10240,43.7
+Distribuidora,Indicação,Demo,8,9520,8030,52.875
+Distribuidora,Indicação,Discovery,6,10340,5770,38.5
+Distribuidora,Indicação,Negotiation,11,17690,7650,31.818181818181817
+Distribuidora,Indicação,Proposal,7,10630,6160,32.857142857142854
+Distribuidora,Orgânico,Demo,8,17120,11960,31.125
+Distribuidora,Orgânico,Discovery,15,20750,5340,33.86666666666667
+Distribuidora,Orgânico,Negotiation,9,14010,7540,36.77777777777778
+Distribuidora,Orgânico,Proposal,19,28010,16970,42.10526315789474
+Distribuidora,Outbound,Demo,8,11720,10540,51.25
+Distribuidora,Outbound,Discovery,19,28710,23370,40.73684210526316
+Distribuidora,Outbound,Negotiation,12,23780,10550,35.666666666666664
+Distribuidora,Outbound,Proposal,17,29030,22280,43.588235294117645
+Distribuidora,Parceiros ERP,Demo,13,25470,17720,38.76923076923077
+Distribuidora,Parceiros ERP,Discovery,17,33030,17300,36.1764705882353
+Distribuidora,Parceiros ERP,Negotiation,9,14110,8150,36.0
+Distribuidora,Parceiros ERP,Proposal,11,25990,17130,44.0
+Indústria,Busca Paga,Demo,18,38820,30270,41.0
+Indústria,Busca Paga,Discovery,16,32040,21390,46.1875
+Indústria,Busca Paga,Negotiation,8,11120,6540,52.75
+Indústria,Busca Paga,Proposal,6,6140,2880,24.833333333333332
+Indústria,Indicação,Demo,9,10010,5370,23.444444444444443
+Indústria,Indicação,Discovery,9,15310,3460,35.44444444444444
+Indústria,Indicação,Negotiation,9,18210,11740,48.22222222222222
+Indústria,Indicação,Proposal,6,6240,1680,33.166666666666664
+Indústria,Orgânico,Demo,13,26570,20610,44.46153846153846
+Indústria,Orgânico,Discovery,11,14690,11020,43.81818181818182
+Indústria,Orgânico,Negotiation,6,6740,2170,29.0
+Indústria,Orgânico,Proposal,7,9030,5270,33.0
+Indústria,Outbound,Demo,11,17190,11530,37.54545454545455
+Indústria,Outbound,Discovery,13,26570,11840,37.92307692307692
+Indústria,Outbound,Negotiation,11,16490,4160,28.90909090909091
+Indústria,Outbound,Proposal,16,22840,14210,35.375
+Indústria,Parceiros ERP,Demo,9,15610,8250,30.444444444444443
+Indústria,Parceiros ERP,Discovery,9,8210,5140,40.0
+Indústria,Parceiros ERP,Negotiation,10,15300,3560,29.2
+Indústria,Parceiros ERP,Proposal,6,10740,7250,44.166666666666664
+Representação,Busca Paga,Demo,15,20950,13100,44.666666666666664
+Representação,Busca Paga,Discovery,10,16200,10930,45.1
+Representação,Busca Paga,Negotiation,11,14790,11530,41.0
+Representação,Busca Paga,Proposal,9,14910,12030,42.0
+Representação,Indicação,Demo,10,15500,8850,38.8
+Representação,Indicação,Discovery,8,10720,6460,38.25
+Representação,Indicação,Negotiation,12,18180,6740,28.666666666666668
+Representação,Indicação,Proposal,17,25330,20760,49.294117647058826
+Representação,Orgânico,Demo,12,20980,12620,38.666666666666664
+Representação,Orgânico,Discovery,9,11910,8340,42.0
+Representação,Orgânico,Negotiation,10,9500,7130,45.3
+Representação,Orgânico,Proposal,12,15980,2670,22.833333333333332
+Representação,Outbound,Demo,13,22970,12640,32.46153846153846
+Representação,Outbound,Discovery,13,14970,4850,28.46153846153846
+Representação,Outbound,Negotiation,13,23570,10530,29.923076923076923
+Representação,Outbound,Proposal,16,29640,14410,37.0
+Representação,Parceiros ERP,Demo,6,7140,6050,41.5
+Representação,Parceiros ERP,Discovery,10,15900,7660,32.9
+Representação,Parceiros ERP,Negotiation,11,18490,9850,28.636363636363637
+Representação,Parceiros ERP,Proposal,10,22300,12550,31.2

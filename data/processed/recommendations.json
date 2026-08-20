@@ -1,0 +1,42 @@
+[
+  {
+    "rank": 1,
+    "initiative": "Playbook de ativação orientado por Time-to-First-Value",
+    "diagnosis": "Contas com TTFV > 7 dias possuem risco superior de churn precoce e menor conversão trial→paid.",
+    "eligible_accounts": 260,
+    "expected_uplift": "18% em conversão trial→paid / -0,6 p.p. churn early-life",
+    "estimated_arr_opportunity": 2222882.16,
+    "confidence": "Alta",
+    "effort": "Médio"
+  },
+  {
+    "rank": 2,
+    "initiative": "ERP Activation Track para clientes com fit operacional",
+    "diagnosis": "Clientes integrados ao ERP apresentam maior sobrevivência, mas parte da base de médio/grande porte não conclui integração nos primeiros 60 dias.",
+    "eligible_accounts": 670,
+    "expected_uplift": "-1,1 p.p. churn mensal em segmentos elegíveis",
+    "estimated_arr_opportunity": 2894916.3,
+    "confidence": "Alta",
+    "effort": "Médio"
+  },
+  {
+    "rank": 3,
+    "initiative": "Churn rescue baseado em queda de pedidos + tickets",
+    "diagnosis": "Queda de uso precede churn antes do pedido formal de cancelamento; tickets de integração ampliam risco.",
+    "eligible_accounts": 39,
+    "expected_uplift": "Retenção de 14% das contas em risco crítico",
+    "estimated_arr_opportunity": 1499153.08,
+    "confidence": "Média/Alta",
+    "effort": "Baixo"
+  },
+  {
+    "rank": 4,
+    "initiative": "Expansion Ready para contas multiuso",
+    "diagnosis": "Contas com alto uso, ERP e e-commerce ativo têm propensão maior a expansão e menor atrito operacional.",
+    "eligible_accounts": 1490,
+    "expected_uplift": "7% expansion MRR no público elegível",
+    "estimated_arr_opportunity": 1912712.55,
+    "confidence": "Média",
+    "effort": "Médio"
+  }
+]

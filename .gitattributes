@@ -1,0 +1,6 @@
+# Keep GitHub language statistics focused on implementation code.
+# Large synthetic datasets and rendered charts are artifacts, not source code.
+data/** linguist-generated=true
+charts/** linguist-generated=true
+*.csv linguist-generated=true
+*.png binary

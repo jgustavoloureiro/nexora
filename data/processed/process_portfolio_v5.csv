@@ -1,0 +1,13 @@
+process_id,process_name,priority_score,automation_readiness,control_risk,variants,handoffs,conformance
+P01,Lead → ICP → Trial,78,84,28,12,5,83.8
+P02,Trial → Activation D0–D7,91,92,22,9,4,87.1
+P03,Opportunity → Closed Won,72,68,34,17,7,78.3
+P04,Closed Won → Handoff CS,84,86,31,8,5,88.2
+P05,Onboarding → Time-to-First-Value,95,79,26,11,4,84.9
+P06,ERP Integration Activation,93,73,42,18,9,77.2
+P07,Health → Churn Rescue,96,88,19,6,3,90.4
+P08,Expansion & Cross-sell,80,66,36,14,6,81.6
+P09,Support → Product Feedback,76,81,24,21,8,73.9
+P10,Business Operations Decision Review,98,74,18,4,2,92.6
+P11,Renewal → Retention & Contract,88,69,29,13,5,82.7
+P12,Billing → Revenue Assurance,82,91,33,7,6,89.3

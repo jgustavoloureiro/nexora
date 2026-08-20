@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" id="Definitions_P11" targetNamespace="https://example.org/nexora-case">
+  <bpmn:process id="Process_P11" name="Renewal to Retention and Contract" isExecutable="false">
+    <bpmn:documentation>Empresa fictícia Nexora. Processo sintético do case. Owner: CS + Finance Ops. KPI: Renewal Rate / GRR.</bpmn:documentation>
+    <bpmn:startEvent id="Start_P11" name="Start"/>
+    <bpmn:task id="Task1_P11" name="Diagnose current state"/>
+    <bpmn:task id="Task2_P11" name="Apply control / action"/>
+    <bpmn:endEvent id="End_P11" name="Outcome measured"/>
+    <bpmn:sequenceFlow id="F1_P11" sourceRef="Start_P11" targetRef="Task1_P11"/>
+    <bpmn:sequenceFlow id="F2_P11" sourceRef="Task1_P11" targetRef="Task2_P11"/>
+    <bpmn:sequenceFlow id="F3_P11" sourceRef="Task2_P11" targetRef="End_P11"/>
+  </bpmn:process>
+</bpmn:definitions>

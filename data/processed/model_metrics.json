@@ -1,0 +1,5 @@
+{
+  "churn_auc": 0.871,
+  "model_type": "GradientBoostingClassifier",
+  "target": "Churn em at\u00e9 120 dias"
+}

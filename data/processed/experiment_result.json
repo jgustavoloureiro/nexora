@@ -1,0 +1,9 @@
+{
+  "name": "Intervenção consultiva contextual em até 24h no trial",
+  "control_n": 4200,
+  "treatment_n": 4200,
+  "control_paid_conversion": 0.251,
+  "treatment_paid_conversion": 0.2798,
+  "relative_uplift": 0.1148,
+  "decision": "Escalar para canais com TTFV > 4 dias e ICP validado; manter guardrail de churn D30."
+}
